@@ -8,6 +8,7 @@ let
   };
 in
 {
+  stylix.targets.zen-browser.profileNames = [ "default" ];
   programs.zen-browser = {
     enable = true;
     setAsDefaultBrowser = true;
