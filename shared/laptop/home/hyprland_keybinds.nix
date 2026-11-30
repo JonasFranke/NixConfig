@@ -1,4 +1,4 @@
-{ lib, ... }:
+{ lib, config, ... }:
 let
   lua = lib.generators.mkLuaInline;
 in
@@ -43,6 +43,12 @@ in
         _args = [
           (lua "mod .. \" + E\"")
           (lua "hl.dsp.exec_cmd(fileManager)")
+        ];
+      }
+      {
+        _args = [
+          (lua "mod .. \" + F\"")
+          (lua "hl.dsp.exec_cmd([[sh -c 'file=$(fd . ${config.home.homeDirectory} | rofi -dmenu -i -p \"Open file\"); [ -n \"$file\" ] && xdg-open \"$file\"']])")
         ];
       }
       {
