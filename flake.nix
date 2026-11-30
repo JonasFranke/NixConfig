@@ -11,7 +11,7 @@
       type = "github";
       owner = "nix-community";
       repo = "home-manager";
-      ref = "release-26.05";
+      ref = "release-26.11";
       inputs.nixpkgs.follows = "nixpkgs-stable";
     };
     home-manager-unstable = {
@@ -38,7 +38,7 @@
       repo = "zen-browser-flake";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
-    stylix.url = "github:nix-community/stylix/release-26.05";
+    stylix.url = "github:nix-community/stylix/master";
     nixos-grub-themes = {
       url = "github:jeslie0/nixos-grub-themes";
       inputs.nixpkgs.follows = "nixpkgs-stable";
