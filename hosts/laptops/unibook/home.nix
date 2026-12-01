@@ -31,6 +31,7 @@
     "${inputs.home-manager-unstable}/modules/services/window-managers/hyprland.nix"
     ./apps/hyprland.nix
     ./apps/waybar.nix
+    ./apps/ghostty.nix
     ../../../shared/laptop/home
   ];
 
