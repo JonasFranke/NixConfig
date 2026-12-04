@@ -37,7 +37,7 @@ in
     "i2c-dev"
     "i2c-piix4"
   ];
-  boot.kernelPackages = pkgs.linuxPackages_latest;
+  #boot.kernelPackages = pkgs.linuxPackages_latest;
 
   services.udev.extraRules = ''
     # Intel AX210 Bluetooth — disable USB autosuspend
