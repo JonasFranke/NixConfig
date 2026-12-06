@@ -38,7 +38,12 @@
       repo = "zen-browser-flake";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
-    stylix.url = "github:nix-community/stylix/master";
+    stylix = {
+      type = "github";
+      owner = "nix-community";
+      repo = "stylix";
+      ref = "release-26.11";
+    };
     nixos-grub-themes = {
       url = "github:jeslie0/nixos-grub-themes";
       inputs.nixpkgs.follows = "nixpkgs-stable";
