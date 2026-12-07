@@ -39,6 +39,8 @@ in
   ];
   #boot.kernelPackages = pkgs.linuxPackages_latest;
 
+  services.fwupd.enable = true;
+
   services.udev.extraRules = ''
     # Intel AX210 Bluetooth — disable USB autosuspend
     ACTION=="add", SUBSYSTEM=="usb", ATTRS{idVendor}=="8087", ATTRS{idProduct}=="0032", ATTR{power/autosuspend}="-1"
