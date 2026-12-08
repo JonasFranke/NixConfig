@@ -293,8 +293,8 @@ in
     unstable.ghostty
     android-studio
     android-tools
-    jetbrains.webstorm
-    jetbrains.idea
+    webstorm
+    intellij-idea
     unstable.discord
     ripgrep
     fd

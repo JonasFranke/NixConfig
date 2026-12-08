@@ -174,8 +174,8 @@
     zoom-us
     discord
     libreoffice-qt
-    unstable.jetbrains.idea
-    unstable.jetbrains.webstorm
+    unstable.intellij-idea
+    unstable.webstorm
     keychain
     texliveFull
     jdk25_headless
