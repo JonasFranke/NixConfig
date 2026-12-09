@@ -322,7 +322,7 @@ in
     winetricks
     wine
     unstable.antigravity-cli
-    nextcloud-client
+    unstable.nextcloud-client
     hyprpaper
     hypridle
     hyprshot

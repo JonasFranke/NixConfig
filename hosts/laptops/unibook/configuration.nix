@@ -152,7 +152,7 @@
     iperf
     p7zip
     unstable.antigravity-cli
-    nextcloud-client
+    unstable.nextcloud-client
     inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.beta
     inputs.nixvim.packages.${pkgs.stdenv.hostPlatform.system}.default
     chromium
