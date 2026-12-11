@@ -436,6 +436,7 @@ in
         hl.exec_cmd("systemctl --user start hyprpolkitagent")
         hl.exec_cmd("hyprnotify")
         hl.exec_cmd("gnome-keyring-daemon --start --components=secrets")
+        hl.exec_cmd("discord --start-minimized")
       end)
     '';
   };
