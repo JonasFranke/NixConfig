@@ -202,6 +202,7 @@
     vlc
     opencloud-desktop
     gnumake
+    tex-fmt
   ];
 
   programs.zsh.enable = true;
