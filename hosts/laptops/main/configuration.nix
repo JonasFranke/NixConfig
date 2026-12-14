@@ -337,14 +337,12 @@ in
     pavucontrol
     playerctl
     unstable.esptool
-    # arduino-ide
     nemo
     zoom-us
     keychain
     cachix
     gimp
     krita
-    # rustdesk
     vlc
     anki
     unstable.nixpkgs-review
@@ -356,7 +354,6 @@ in
     nixfmt
     brscan4
     noriskclient-launcher
-    #unstable.scalable-cli
     unstable.skills
     obsidian
     tldr
@@ -364,6 +361,7 @@ in
     bottles
     tor-browser
     inputs.agenix.packages.x86_64-linux.default
+    unstable.opencode
   ];
 
   nixpkgs.config.android_sdk.accept_license = true;
