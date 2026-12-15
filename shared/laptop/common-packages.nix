@@ -49,5 +49,4 @@ with pkgs;
   texstudio
   tldr
   skills
-  unstable.opencode
 ]
