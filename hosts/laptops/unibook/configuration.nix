@@ -10,6 +10,7 @@
     ./hardware-configuration.nix
     ../../../shared/laptop
     ./stylix.nix
+    ./packages.nix
   ];
 
   age.identityPaths = [ "/etc/ssh/ssh_host_ed25519_key" ];
@@ -125,85 +126,6 @@
 
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
-
-  # List packages installed in system profile. To search, run:
-  # $ nix search wget
-  environment.systemPackages = with pkgs; [
-    vim # Do not forget to add an editor to edit configuration.nix! The Nano editor is also installed by default.
-    gh
-    git
-    zoxide
-    oh-my-zsh
-    curl
-    spotify
-    fzf
-    ripgrep
-    unzip
-    zip
-    fd
-    rlwrap
-    gcc
-    localsend
-    unstable.bun
-    python3
-    fastfetch
-    biome
-    wl-clipboard
-    iperf
-    p7zip
-    unstable.antigravity-cli
-    unstable.nextcloud-client
-    inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.beta
-    inputs.nixvim.packages.${pkgs.stdenv.hostPlatform.system}.default
-    chromium
-    hyprpaper
-    hypridle
-    hyprnotify
-    hyprsunset
-    hyprpolkitagent
-    rofi
-    rofi-power-menu
-    rofi-network-manager
-    pavucontrol
-    playerctl
-    brightnessctl
-    openconnect
-    networkmanagerapplet
-    btop
-    usbutils
-    zoom-us
-    discord
-    libreoffice-qt
-    unstable.intellij-idea
-    unstable.webstorm
-    keychain
-    texliveFull
-    jdk25_headless
-    texstudio
-    nemo
-    cachix
-    nixpkgs-review
-    cbonsai
-    sl
-    openssl
-    nodejs_24
-    appimage-run
-    hyprshot
-    acpi
-    anki
-    ffmpeg
-    heroic
-    rpi-imager
-    krita
-    teamtype
-    skills
-    scribus
-    tldr
-    vlc
-    opencloud-desktop
-    gnumake
-    tex-fmt
-  ];
 
   programs.zsh.enable = true;
   users.defaultUserShell = pkgs.zsh;

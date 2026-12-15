@@ -7,18 +7,13 @@
   inputs,
   ...
 }:
-let
-  nixvim = inputs.nixvim.packages.${pkgs.stdenv.hostPlatform.system}.default.extend {
-    colorschemes.tokyonight.enable = false;
-    colorschemes.nord.enable = true;
-  };
-in
 {
   imports = [
     # Include the results of the hardware scan.
     ./hardware-configuration.nix
     ../../../shared/laptop
     ./stylix.nix
+    ./packages.nix
   ];
 
   age.identityPaths = [ "/etc/ssh/ssh_host_ed25519_key" ];
@@ -274,96 +269,6 @@ in
   };
 
   # system.autoUpgrade.enable = true;
-  # List packages installed in system profile. To search, run:
-  # $ nix search wget
-  environment.systemPackages = with pkgs; [
-    vim
-    wget
-    gh
-    curl
-    unstable.spotify
-    modrinth-app
-    git
-    jq
-    oh-my-zsh
-    zoxide
-    usbutils
-    fzf
-    networkmanagerapplet
-    unstable.ghostty
-    android-studio
-    android-tools
-    webstorm
-    intellij-idea
-    unstable.discord
-    ripgrep
-    fd
-    unstable.heroic
-    btop
-    nvtopPackages.nvidia
-    chromium
-    python314
-    unstable.bun
-    unzip
-    zip
-    ffmpeg
-    libreoffice-qt
-    prusa-slicer
-    signal-desktop
-    inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.beta
-    nixvim
-    iperf
-    wl-clipboard
-    rlwrap
-    rsync
-    p7zip
-    protontricks
-    protonplus
-    winetricks
-    wine
-    unstable.antigravity-cli
-    unstable.nextcloud-client
-    hyprpaper
-    hypridle
-    hyprshot
-    hyprsunset
-    hyprnotify
-    hyprpolkitagent
-    brightnessctl
-    rofi
-    rofi-power-menu
-    rofi-bluetooth
-    rofi-network-manager
-    pavucontrol
-    playerctl
-    unstable.esptool
-    nemo
-    zoom-us
-    keychain
-    cachix
-    gimp
-    krita
-    vlc
-    anki
-    unstable.nixpkgs-review
-    texliveFull
-    texstudio
-    unstable.ausweisapp
-    losslesscut-bin
-    shotcut
-    nixfmt
-    brscan4
-    noriskclient-launcher
-    unstable.skills
-    obsidian
-    tldr
-    unstable.opencloud-desktop
-    bottles
-    tor-browser
-    inputs.agenix.packages.x86_64-linux.default
-    unstable.opencode
-  ];
-
   nixpkgs.config.android_sdk.accept_license = true;
 
   services.hardware.openrgb = {
