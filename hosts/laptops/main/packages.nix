@@ -45,6 +45,5 @@ in
       bottles
       tor-browser
       inputs.agenix.packages.x86_64-linux.default
-      unstable.opencode
     ]);
 }
