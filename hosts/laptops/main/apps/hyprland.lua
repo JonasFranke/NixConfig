@@ -335,6 +335,7 @@ hl.window_rule({
   no_initial_focus = true,
 })
 
+-- Zen extension windows
 hl.on("window.open", function(w)
   if w.class ~= "zen-beta" then return end
   if w.initial_title ~= "Zen Browser" then return end
