@@ -151,7 +151,7 @@
     withUWSM = true;
   };
 
-  services.teamviewer.enable = true;
+  services.teamviewer.enable = false;
 
   # Power management
   powerManagement = {
