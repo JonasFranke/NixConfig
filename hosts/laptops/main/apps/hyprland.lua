@@ -335,6 +335,37 @@ hl.window_rule({
   no_initial_focus = true,
 })
 
+hl.on("window.open", function(w)
+  if w.class ~= "zen-beta" then return end
+  if w.initial_title ~= "Zen Browser" then return end
+
+  local ff_windows = hl.get_windows({ class = "zen-beta" })
+  if #ff_windows <= 1 then return end
+
+  hl.dispatch(hl.dsp.window.float({ action = "set", window = w }))
+
+  local sub
+  sub = hl.on("window.title", function(tw)
+    if tw.address ~= w.address then return end
+    if tw.title == ""
+        or tw.title == "Zen Beta"
+        or tw.title == "about:blank"
+        or tw.title:match("^about:.*Zen Beta$") then
+      return
+    end
+
+    sub:remove()
+
+    if tw.title:match("^Extension:") then
+      hl.dispatch(hl.dsp.window.resize({ x = 800, y = 600, window = tw }))
+      hl.dispatch(hl.dsp.window.center({ window = tw }))
+      hl.dispatch(hl.dsp.focus({ window = tw }))
+    else
+      hl.dispatch(hl.dsp.window.float({ action = "unset", window = tw }))
+    end
+  end)
+end)
+
 -- Autostart
 hl.on("hyprland.start", function()
   hl.exec_cmd(terminal)
