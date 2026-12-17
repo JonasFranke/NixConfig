@@ -367,6 +367,34 @@ hl.on("window.open", function(w)
   end)
 end)
 
+-- Little Zen
+hl.on("window.open", function(w)
+  if w.class ~= "zen-beta" then return end
+  if w.initial_title ~= "Little Zen" then return end
+
+  hl.dispatch(hl.dsp.window.float({ action = "set", window = w }))
+  hl.dispatch(hl.dsp.window.resize({ x = 800, y = 600, window = w }))
+  hl.dispatch(hl.dsp.window.center({ window = w }))
+  hl.dispatch(hl.dsp.focus({ window = w }))
+end)
+hl.bind("CTRL + O", function()
+  local active = hl.get_active_window()
+
+  if active and active.class == "zen-beta" and active.initial_title == "Little Zen" then
+    local windows = hl.get_windows({ class = "zen-beta" })
+    for _, w in ipairs(windows) do
+      if w.initial_title ~= "Little Zen" then
+        hl.dispatch(hl.dsp.send_shortcut({ mods = "CTRL", key = "O" }))
+        hl.dispatch(hl.dsp.focus({ window = w }))
+        return
+      end
+    end
+  end
+
+  -- Pass Ctrl+O through if not in Little Zen (or no main Zen window was found)
+  hl.dispatch(hl.dsp.send_shortcut({ mods = "CTRL", key = "O" }))
+end)
+
 -- Autostart
 hl.on("hyprland.start", function()
   hl.exec_cmd(terminal)
