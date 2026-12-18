@@ -218,17 +218,9 @@ hl.animation({
 })
 
 -- settings.bind
-local mod = "SUPER"
 hl.bind("switch:on:Lid Switch", hl.dsp.exec_cmd("hyprlock"), {
   locked = true,
 })
-
-for i = 1, 9 do
-  local workspace = tostring(i)
-  local key = "code:1" .. tostring(i - 1)
-  hl.bind(mod .. " + " .. key, hl.dsp.focus({ workspace = workspace }))
-  hl.bind(mod .. " + SHIFT + " .. key, hl.dsp.window.move({ workspace = workspace }))
-end
 
 -- settings.window_rule
 hl.window_rule({
