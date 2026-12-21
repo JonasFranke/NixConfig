@@ -32,7 +32,7 @@
     "i2c-dev"
     "i2c-piix4"
   ];
-  #boot.kernelPackages = pkgs.linuxPackages_latest;
+  boot.kernelPackages = pkgs.unstable.linuxPackages_latest;
 
   services.fwupd.enable = true;
 
@@ -145,6 +145,7 @@
     powerManagement.finegrained = false;
     open = true;
     nvidiaSettings = true;
+    package = pkgs.unstable.linuxPackages_latest.nvidiaPackages.latest;
 
     prime = {
       intelBusId = "PCI:0:2:0";
