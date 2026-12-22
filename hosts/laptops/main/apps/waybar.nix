@@ -43,6 +43,7 @@ in
 
       "network" = {
         format-wifi = " {essid} ({signalStrength}%) ↑ {bandwidthUpBytes} | ↓ {bandwidthDownBytes}";
+        format-disconnected = " No connection";
         format = "{ifname}";
         tooltip-format = "{ifname}: {essid}@{frequency}GHz: {ipaddr}";
         interval = 30;

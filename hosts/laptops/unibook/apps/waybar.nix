@@ -88,6 +88,7 @@ in
 
       "network" = {
         format-wifi = " {essid} ({signalStrength}%) | ↑ {bandwidthUpBytes} ↓ {bandwidthDownBytes}";
+        format-disconnected = " No connection";
         tooltip-format-wifi = " {essid}@{frequency}GHz | {ipaddr} | ↑ {bandwidthUpBytes} ↓ {bandwidthDownBytes}";
         format-ethernet = "󰊗 {ifname} | ↑ {bandwidthUpBytes} ↓ {bandwidthDownBytes}";
         tooltip-format-ethernet = "󰊗 {ifname} | {ipaddr} | ↑ {bandwidthUpBytes} ↓ {bandwidthDownBytes}";
