@@ -43,6 +43,7 @@
       owner = "nix-community";
       repo = "stylix";
       ref = "release-26.11";
+      inputs.nixpkgs.follows = "nixpkgs-stable";
     };
     nixos-grub-themes = {
       url = "github:jeslie0/nixos-grub-themes";
