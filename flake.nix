@@ -49,6 +49,9 @@
       url = "github:jeslie0/nixos-grub-themes";
       inputs.nixpkgs.follows = "nixpkgs-stable";
     };
+    ncro = {
+      url = "github:manic-systems/ncro";
+    };
   };
   outputs =
     {
