@@ -636,15 +636,16 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1798161819,
-        "narHash": "sha256-seIR4yVCQcCjETPQPBMjF0gS7pNZtLJbB8IgsEXSSMk=",
+        "lastModified": 1798156952,
+        "narHash": "sha256-W0ktFQ/i5jd38kFHSy1Q2BlSSnXmc3tKWtcn4OewK/U=",
         "owner": "manic-systems",
         "repo": "ncro",
-        "rev": "45aa2149b43dee4f14e149999e6553194c0e20c1",
+        "rev": "24ff8434280bcc430eea8f18437e9952e74e2d7e",
         "type": "github"
       },
       "original": {
         "owner": "manic-systems",
+        "ref": "v2.5.0",
         "repo": "ncro",
         "type": "github"
       }

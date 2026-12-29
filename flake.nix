@@ -50,7 +50,10 @@
       inputs.nixpkgs.follows = "nixpkgs-stable";
     };
     ncro = {
-      url = "github:manic-systems/ncro";
+      type = "github";
+      owner = "manic-systems";
+      repo = "ncro";
+      ref = "v2.5.0";
     };
   };
   outputs =
