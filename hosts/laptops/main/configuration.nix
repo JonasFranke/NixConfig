@@ -55,11 +55,16 @@
 
   powerManagement.enable = true;
 
-  networking.networkmanager.enable = true;
   networking.hostName = "nixos"; # Define your hostname.
-  networking.networkmanager.wifi.powersave = false;
 
   # Enable networking
+  networking.networkmanager = {
+    enable = true;
+    wifi.powersave = false;
+    plugins = with pkgs; [
+      networkmanager-openconnect
+    ];
+  };
 
   hardware.i2c.enable = true;
   hardware.enableAllFirmware = true;
