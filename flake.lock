@@ -258,11 +258,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798379587,
-        "narHash": "sha256-j0uGuRRORJIchOcBw1/06AR+0T2idoqSL1+RKg534Ok=",
+        "lastModified": 1798557078,
+        "narHash": "sha256-XPuF1O8pJPhSQf6oWBFROy2AvwzpNk4UUcANKglFFGI=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "c122f642a321c80f75ddc9d0748c347c5c77b03c",
+        "rev": "aa0a6b14241f00d344e1a56a9992a61be71b335a",
         "type": "github"
       },
       "original": {
@@ -279,11 +279,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798514847,
-        "narHash": "sha256-3JEi7V0iguDOFAt252uRymEme2RdtOt9zOkLywt3ktw=",
+        "lastModified": 1798573129,
+        "narHash": "sha256-+akzL40jdH0rJhOE1eeWabsnyaHXvb7yHxktn0v2xb4=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "eb92f53d53ba13dfb5066c8441e845a808005fd5",
+        "rev": "20766afc95ef131102f8711d0f8f3b36afcb716d",
         "type": "github"
       },
       "original": {
@@ -631,6 +631,25 @@
         "type": "github"
       }
     },
+    "ncro": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_3"
+      },
+      "locked": {
+        "lastModified": 1798156952,
+        "narHash": "sha256-W0ktFQ/i5jd38kFHSy1Q2BlSSnXmc3tKWtcn4OewK/U=",
+        "owner": "manic-systems",
+        "repo": "ncro",
+        "rev": "24ff8434280bcc430eea8f18437e9952e74e2d7e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "manic-systems",
+        "ref": "v2.5.0",
+        "repo": "ncro",
+        "type": "github"
+      }
+    },
     "nixos-grub-themes": {
       "inputs": {
         "nixpkgs": [
@@ -726,6 +745,19 @@
     },
     "nixpkgs_3": {
       "locked": {
+        "lastModified": 1794042290,
+        "narHash": "sha256-VZ8WvA9m3XN36juXyg/GwbDRU2OezOHJlXpJCXkccv0=",
+        "rev": "f4a03c008967841f2a0b3cb7c436fc6fc31671f6",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1113206.f4a03c008967/nixexprs.tar.zst?lastModified=1794042290&rev=f4a03c008967841f2a0b3cb7c436fc6fc31671f6"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
+      }
+    },
+    "nixpkgs_4": {
+      "locked": {
         "lastModified": 1797189117,
         "narHash": "sha256-zsKOzohNknKI3FfrbWAdSFvq2di/VyGUHtca4IMzQO8=",
         "rev": "39b5f66b5e5b20ccd09f8bb68dfb44126068fe94",
@@ -740,7 +772,7 @@
     "nixvim": {
       "inputs": {
         "flake-parts": "flake-parts",
-        "nixpkgs": "nixpkgs_3",
+        "nixpkgs": "nixpkgs_4",
         "nixvim": "nixvim_2"
       },
       "locked": {
@@ -833,6 +865,7 @@
         "home-manager": "home-manager",
         "home-manager-unstable": "home-manager-unstable",
         "hyprland": "hyprland",
+        "ncro": "ncro",
         "nixos-grub-themes": "nixos-grub-themes",
         "nixpkgs-stable": "nixpkgs-stable",
         "nixpkgs-unstable": "nixpkgs-unstable",

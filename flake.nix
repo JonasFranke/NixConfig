@@ -49,6 +49,12 @@
       url = "github:jeslie0/nixos-grub-themes";
       inputs.nixpkgs.follows = "nixpkgs-stable";
     };
+    ncro = {
+      type = "github";
+      owner = "manic-systems";
+      repo = "ncro";
+      ref = "v2.5.0";
+    };
   };
   outputs =
     {
