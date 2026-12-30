@@ -76,14 +76,6 @@
             agenix.nixosModules.default
           ];
         };
-        ncro = nixpkgs-stable.lib.nixosSystem {
-          specialArgs = { inherit inputs; };
-          system = "x86_64-linux";
-          modules = [
-            ./hosts/servers/ncro/configuration.nix
-            agenix.nixosModules.default
-          ];
-        };
         nixos = nixpkgs-stable.lib.nixosSystem {
           specialArgs = { inherit inputs; };
           system = "x86_64-linux";

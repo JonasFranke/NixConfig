@@ -8,6 +8,7 @@
     # Include the results of the hardware scan.
     ./hardware-configuration.nix
     ./opencloud.nix
+    ./ncro.nix
     ./borgbackup.nix
     ../../../shared/server
     ./secrets.nix
