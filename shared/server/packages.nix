@@ -6,6 +6,7 @@
     vim
     git
     curl
+    zoxide
     fastfetch
     btop
     iperf
