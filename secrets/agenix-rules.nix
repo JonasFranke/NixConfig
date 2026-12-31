@@ -9,10 +9,12 @@ let
   opencloud = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIH4lGYYnNcwUK23Yl3tGRQdaraKTaiMDuLvq9YuGVxnw";
   nixos = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIClNi2DLnPx4aYXcyt2T6rfwiqZIXYTsWNfemqc5D4qo"; # Main laptop
   unibook = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGcYnaqDLIfmSCh7Q1C8j0fBicEIMwGrWTw3ynyoBX2S";
+  media = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEa7/stmlyU2alZzd1nlmuNGtnRZ2OY36jKGwFkzNBdx";
   systems = [
     opencloud
     nixos
     unibook
+    media
   ];
 in
 {
