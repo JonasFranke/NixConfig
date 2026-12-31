@@ -76,6 +76,14 @@
             agenix.nixosModules.default
           ];
         };
+        media = nixpkgs-unstable.lib.nixosSystem {
+          specialArgs = { inherit inputs; };
+          system = "x86_64-linux";
+          modules = [
+            ./hosts/servers/media/configuration.nix
+            agenix.nixosModules.default
+          ];
+        };
         nixos = nixpkgs-stable.lib.nixosSystem {
           specialArgs = { inherit inputs; };
           system = "x86_64-linux";
